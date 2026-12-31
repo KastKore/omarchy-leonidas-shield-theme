@@ -1,6 +1,6 @@
 # Wallpapers
 
-The pictures in `backgrounds/` and `preview.png` are artwork by Billy Legal, (c) 2026 KastKore.
+The pictures in `backgrounds/` and `thumbnails/`, and `preview.png`, are artwork by Billy Legal, (c) 2026 KastKore.
 They are not covered by the MIT licence of the theme.
 
 They are shared under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0):
